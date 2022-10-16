@@ -1,0 +1,143 @@
+{
+  "main": {
+    "id": "f50a05c1ee007c9d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0521f1a480fcecbc",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Fight Night/Fight Night.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0ccbbb0bbceb159c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e15e7e6cdc2126a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb70145ed602aa6b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "9eadb4c4d7fa84f2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "5908fa32230f8d33",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "daa7d1aeec447bcf",
+    "type": "split",
+    "children": [
+      {
+        "id": "18a513fee5e14512",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c54c0e8e4100feb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fight Night/Fight Night.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "4bd337d50a13a1be",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Fight Night/Fight Night.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "6d88e3eb51840d48",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "ea0d6863d766079d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Fight Night/Fight Night.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "cb70145ed602aa6b",
+  "lastOpenFiles": [
+    "Home.md",
+    "Fight Night/People/Shades.md",
+    "Fight Night/Groups/The Family.md",
+    "Fight Night/Places/The Mash.md",
+    "Fight Night/Items/The White Death.md",
+    "Fight Night/Events/Bio Mutant Heist.md",
+    "Fight Night/People/Sandy Mckenzie.md",
+    "Fight Night/People/Jason Hon.md",
+    "Fight Night/People/Allison Larian.md"
+  ]
+}

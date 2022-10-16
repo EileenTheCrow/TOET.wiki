@@ -1,0 +1,1 @@
+Unidentified individuals using a stolen "Pest Be Gone" van broke into [[The Mash]] and stole [[Sandy Mckenzie]]'s Biomutant rig [[The White Death]]. The stolen van was klept by [[The Grub Boys]] a few months earlier, likely the culprits. [[Sandy Mckenzie]] suspects that [[Jason Hon]] is the organizer as there was some internal sabatoge of [[The Mash]] security system.

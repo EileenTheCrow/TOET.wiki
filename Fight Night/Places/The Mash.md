@@ -1,0 +1,1 @@
+Biomutant fighting ring. Owned by [[Allison Larian]] and hosts fighters, like [[Sandy Mckenzie]] and [[Jason Hon]].

@@ -1,0 +1,1 @@
+Sewer Dwelling gang, likely responsible for stealing [[The White Death]] from [[Sandy Mckenzie]].
